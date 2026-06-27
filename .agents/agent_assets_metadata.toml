@@ -1,0 +1,31 @@
+uploads = []
+
+[[generated]]
+id = "5ffZTwT5fIHOxdn7JbOog"
+uri = "file://artifacts/mythos-website/public/images/investors/investor-hero-bg.png"
+type = "image"
+title = "investor vault hero background v2"
+
+[[generated]]
+id = "8etdAbr_qEAnR71DAOI7B"
+uri = "file://artifacts/mythos-website/public/images/investors/deck-vault-bg.png"
+type = "image"
+title = "investor deck vault background"
+
+[[generated]]
+id = "EdaOn2REsv7lTVv8mO_WU"
+uri = "file://artifacts/mythos-website/public/images/company/hero-vault-bg.png"
+type = "image"
+title = "company hero vault"
+
+[[outputs]]
+id = "zRua3OOOGXXZgKk8limEX"
+uri = "file://docs/LAUNCH_READINESS.md"
+type = "text"
+title = "Launch Readiness & Deployment Runbook (Railway + GoDaddy)"
+
+[[outputs]]
+id = "sYPyRo5E4Z8bDpCQrg1kj"
+uri = "file://dist/mythos-aisecurity-source-2026-06-26.zip"
+type = "unspecified"
+title = "Mythos AI Security — full website source (download, edit & deploy)"

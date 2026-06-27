@@ -1,0 +1,5 @@
+- [Mythos website dev & verification](mythos-website-dev.md) — mythos-website gotchas: build/dev-server, asset compression recipes, opacity-only route fade, screenshots, forms/consent coupling.
+- [pnpm install blocked by husky](pnpm-install-husky.md) — `pnpm add` trips the git-write sandbox block via the husky prepare hook; prefix with `HUSKY=0`. Never touch `.git/`.
+- [Pointer flick/throw velocity](pointer-flick-velocity.md) — measure drag-release velocity in DOM pointer events (event-time), not the render loop, or fast flicks lose momentum.
+- [Careers Open Talent privacy](careers-open-talent-privacy.md) — /careers is email-only: never persist/log applicant data or resumes; shared lib/email.ts must not log subject/to/body (careers subject embeds applicant name).
+- [Mythos deployment & DNS](mythos-deploy-dns.md) — off-Replit hosting (forms' relative /api breaks across origins, static-export serving, Resend key vs connection) + GoDaddy apex-forwarding TLS warning fix.
